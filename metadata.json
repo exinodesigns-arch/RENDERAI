@@ -1,0 +1,5 @@
+{
+  "name": "Architectural AI Designer",
+  "description": "An application for the architectural industry where users can upload an image of a structure, provide a text prompt, and have an AI redesign it while preserving the core structure.",
+  "requestFramePermissions": []
+}
